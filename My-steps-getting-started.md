@@ -10,4 +10,6 @@ TODO - ensure one shows up or button to download
 
 1. Project suggest for the initialization effect in the Ensemble rules tool
 
+1. Noted ensemble js file is got some mathy type functions but generally a dump of random shared code
+
 
