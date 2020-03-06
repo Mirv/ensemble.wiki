@@ -8,3 +8,6 @@ TODO - ensure one shows up or button to download
 
 1. Found the loading of the schema was buggy - opened ticket on it - [Issue](https://github.com/Mirv/ensemble/issues/1)
 
+1. Project suggest for the initialization effect in the Ensemble rules tool
+
+
