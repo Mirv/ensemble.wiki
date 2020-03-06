@@ -12,6 +12,4 @@ TODO - ensure one shows up or button to download
 
 1. Noted ensemble js file is got some mathy type functions but generally a dump of random shared code
 
-1. The ensemble js file also holds a portion for API exposure - should be an extra file https://github.com/Mirv/ensemble/blob/d88c652e9585ab21e1814bb12a8dcccd939c9bbe/ensembletool/jslib/ensemble.js#L725
-
-
+1. The ensemble js file also holds a portion for API exposure - should be separate file - [Link](https://github.com/Mirv/ensemble/blob/d88c652e9585ab21e1814bb12a8dcccd939c9bbe/ensembletool/jslib/ensemble.js#L725)
